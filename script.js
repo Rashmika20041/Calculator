@@ -45,7 +45,7 @@ function handleSymbol(symbol) {
             break;
     }
 }
-
+//
 function handleMath(symbol) {
     if (buffer === "0") {
         return;
